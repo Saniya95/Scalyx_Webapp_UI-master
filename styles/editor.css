@@ -1,0 +1,37 @@
+.ProseMirror-focused {
+  outline: none;
+}
+
+.ProseMirror:focus {
+  outline: none;
+}
+
+.ProseMirror h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.ProseMirror h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.ProseMirror h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.ProseMirror h4 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.ProseMirror h5 {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.ProseMirror h6 {
+  font-size: 0.875rem;
+  font-weight: 500;
+}

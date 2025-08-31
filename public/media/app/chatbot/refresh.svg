@@ -1,0 +1,26 @@
+<svg width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_157_161)">
+<circle cx="23" cy="23" r="15.5" fill="#F1F9FF" stroke="url(#paint0_radial_157_161)"/>
+<path d="M23.0016 19.9996V22.9996L24.5016 24.4996M16.2891 22.2496C16.4571 20.5996 17.2268 19.0693 18.4511 17.9505C19.6755 16.8318 21.2688 16.203 22.9272 16.184C24.5856 16.1651 26.1929 16.7574 27.4425 17.8478C28.6921 18.9383 29.4965 20.4507 29.7022 22.0964C29.9079 23.742 29.5005 25.4059 28.5578 26.7704C27.6151 28.1349 26.203 29.1046 24.591 29.4945C22.979 29.8843 21.2799 29.667 19.8178 28.8841C18.3557 28.1012 17.2331 26.8074 16.6641 25.2496M16.2891 28.9996V25.2496H20.0391" stroke="url(#paint1_radial_157_161)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_157_161" x="0" y="0" width="46" height="46" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="3.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0601575 0 0 0 0 0.126003 0 0 0 0 0.186784 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_157_161"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_157_161" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_157_161" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(39 7) rotate(132.173) scale(52.4302 176.701)">
+<stop stop-color="#78FFD6"/>
+<stop offset="0.97943" stop-color="#002BFF"/>
+</radialGradient>
+<radialGradient id="paint1_radial_157_161" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(29.7543 16.1836) rotate(132.1) scale(22.0934 74.4401)">
+<stop stop-color="#78FFD6"/>
+<stop offset="0.97943" stop-color="#002BFF"/>
+</radialGradient>
+</defs>
+</svg>

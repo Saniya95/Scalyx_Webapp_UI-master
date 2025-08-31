@@ -1,0 +1,52 @@
+.rbc-calendar {
+  background-color: white;
+  border : none !important;
+  border-radius: 0.5rem !important;
+}
+
+.rbc-off-range-bg {
+  background-color: white !important;
+ 
+}
+
+.rbc-off-range {
+  color: #dddddf !important;
+}
+
+.rbc-toolbar {
+  display: none !important;
+}
+
+.rbc-month-view {
+  border: none !important;
+}
+.rbc-month-header {
+  border-radius: 20px !important;
+}
+.rbc-header{
+  padding: 0.3rem 0 !important;
+  font-weight: 400 !important;
+
+}
+
+.rbc-day-bg + .rbc-day-bg {
+  border-left: 1px solid #e5e7eb;
+}
+
+.rbc-month-row + .rbc-month-row {
+  border-top: 1px solid #e5e7eb;
+}
+
+.rbc-event {
+  padding: 0;
+  margin-bottom: 2px;
+  border-radius: 0.25rem;
+}
+
+.rbc-event-content {
+  padding: 0;
+}
+
+.rbc-today {
+  background-color: #f9fafb;
+}
